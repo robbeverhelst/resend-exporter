@@ -1,3 +1,9 @@
+## [1.0.15](https://github.com/robbeverhelst/resend-exporter/compare/v1.0.14...v1.0.15) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#64](https://github.com/robbeverhelst/resend-exporter/issues/64)) ([4592c3c](https://github.com/robbeverhelst/resend-exporter/commit/4592c3c4a28e23d83b9d46170ee1e776e658fef5))
+
 ## [1.0.14](https://github.com/robbeverhelst/resend-exporter/compare/v1.0.13...v1.0.14) (2026-11-27)
 
 ### Bug Fixes
