@@ -35,7 +35,7 @@ jobs:
 
       # semantic-release v26 requires node >=26.13; under Bun it sees Bun's
       # Node-compat version (v26.3.0) and refuses to run, so run it on Node.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "26.14.0"
 
