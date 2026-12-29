@@ -1,3 +1,9 @@
+## [1.0.16](https://github.com/robbeverhelst/resend-exporter/compare/v1.0.15...v1.0.16) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** update dependency svix to ^2.12.0 ([#77](https://github.com/robbeverhelst/resend-exporter/issues/77)) ([387456f](https://github.com/robbeverhelst/resend-exporter/commit/387456fbd4e1191ef1ad3d1992afb5bf912062b5))
+
 ## [1.0.15](https://github.com/robbeverhelst/resend-exporter/compare/v1.0.14...v1.0.15) (2026-12-01)
 
 ### Bug Fixes
